@@ -6,7 +6,7 @@ import { frontmatter as nowFrontmatter } from "./now.mdx";
 import { cardMap } from "@/og/card";
 
 export const publishDate = new Date("2025-09-09");
-export const contentModifiedDate = new Date("2026-08-07");
+export const contentModifiedDate = new Date("2026-12-30");
 
 const allPosts: CollectionEntry<"feed">[] = (await getCollection("feed")).sort(
   (a, b) => b.data.order - a.data.order,
@@ -48,6 +48,13 @@ const cardSvg = (id: string): string => ogCards.get(`feed/${id}`) ?? ogCards.get
         <p class="text-xl md:text-2xl">
           I build things, I make art, and I think out loud. Marketing engineer, contemporary artist,
           data person, all the same person. This is where every side lives.
+        </p>
+        <p class="text-base md:text-lg">
+          One thing I built is a free <a
+            href="https://starter.zmoki.xyz/"
+            class="text-zmoki-flame-500 underline decoration-dotted decoration-2 underline-offset-4 hover:no-underline"
+            >Astro starter template</a
+          > that your AI assistant can set up for you.
         </p>
       </article>
 
